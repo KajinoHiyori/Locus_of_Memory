@@ -1,0 +1,254 @@
+#==============================================================================
+#
+# 魔法関連オブジェクトのパターン1 [Magicobject000.txt]
+# Author : SHUMA AIZU
+#
+#==============================================================================
+
+SCRIPT
+
+#------------------------------------------------------------------------------
+# 浮遊魔法
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 0
+	POS = 1519 0 -884
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 0
+	POS = 3487 0 -3377
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 0
+	POS = -1986 0 -3310
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+#------------------------------------------------------------------------------
+# 燃焼魔法
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 1
+	POS = -906 0 -617
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 1
+	POS = -3600 0 1372
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 1
+	POS = -2710 0 -83
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 1
+	POS = -1680 0 -4258
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+#------------------------------------------------------------------------------
+# 洪水魔法
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 2
+	POS = 2502 0 1223
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 2
+	POS = 2950 0 627
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 2
+	POS = 3895 0 1350
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 2
+	POS = -1809 0 -3310
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+#------------------------------------------------------------------------------
+# FLASH
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 3
+	POS = 511 0 -417
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 3
+	POS = 170 0 -1446
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 3
+	POS = -247 0 -533
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 3
+	POS = -1095 0 -4565
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+#------------------------------------------------------------------------------
+# 燃焼魔法
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 4
+	POS = -3682 0 338
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 4
+	POS = -4499 0 -476
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 4
+	POS = -1400 0 -3257
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+#------------------------------------------------------------------------------
+# 時止め
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 7
+	POS = -2800 0 -1900
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+#------------------------------------------------------------------------------
+# 雨乞い魔法
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 10
+	POS = 954 0 555
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 10
+	POS = 1167 0 1053
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 10
+	POS = -2329 0 -3275
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+#------------------------------------------------------------------------------
+# 凍結魔法
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 13
+	POS = 4644 0 1304
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 13
+	POS = 3216 0 395
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 13
+	POS = 3308 0 1445
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 13
+	POS = -3795 0 -1500
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+#------------------------------------------------------------------------------
+# 成長魔法
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 16
+	POS = 769 0 -1605
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 16
+	POS = 2221 0 -1700
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 16
+	POS = -2292 0 -3492
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+#------------------------------------------------------------------------------
+# 移動速度上昇魔法
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 19
+	POS = 3500 0 -148
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 19
+	POS = 3496 0 -1608
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 19
+	POS = -1652 0 -3265
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+#------------------------------------------------------------------------------
+# 時間魔法
+#------------------------------------------------------------------------------
+DROPMAGICSET
+	TYPE = 22
+	POS = 0 0 -4920
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 22
+	POS = 999 34 -3106
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+DROPMAGICSET
+	TYPE = 22
+	POS = 2460 0 -4118
+	RADIUS = 100.0
+END_DROPMAGICSET
+
+END_SCRIPT
+

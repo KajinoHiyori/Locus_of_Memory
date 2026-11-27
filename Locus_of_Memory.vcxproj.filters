@@ -1,0 +1,471 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="game">
+      <UniqueIdentifier>{cad07cf5-e104-45e6-bbc5-fe53eb3f4d11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game\cpp">
+      <UniqueIdentifier>{15c702e4-d04b-41b3-b357-ff29f0ba3c0d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game\h">
+      <UniqueIdentifier>{cbd1d22b-01ef-450a-96cb-bf1634cbbc6a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="title">
+      <UniqueIdentifier>{5ad73804-26f5-4b7a-b22c-455e05aaaf96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="title\cpp">
+      <UniqueIdentifier>{57605b82-91bf-4be7-a7ed-b414ff74ec86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="title\h">
+      <UniqueIdentifier>{1b1e5e77-7de2-40c5-9954-93378634d1ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="main">
+      <UniqueIdentifier>{0dba3bec-3689-4fe1-a14a-f7cd53535e3d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="main\cpp">
+      <UniqueIdentifier>{490483f2-3924-4ee1-af86-a69caa1c345c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="main\h">
+      <UniqueIdentifier>{6c697ef1-42dc-4206-96de-26ce775ca7b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="result">
+      <UniqueIdentifier>{81c8aae7-5c09-4881-b807-1f060a792573}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="result\cpp">
+      <UniqueIdentifier>{eedc9ca6-451d-4c2e-b911-7b33cdfd28c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="result\h">
+      <UniqueIdentifier>{3a9ac687-f870-4278-9059-020901306256}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tutorial">
+      <UniqueIdentifier>{b7729b8b-53e7-4363-a06d-dd16a03aa7cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tutorial\cpp">
+      <UniqueIdentifier>{0b632100-46d3-4557-97ec-35e8bf3747a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tutorial\h">
+      <UniqueIdentifier>{c4586c72-149c-4d10-9148-31ec051e509e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object">
+      <UniqueIdentifier>{4082caad-2f77-4036-a768-788ab7941aed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object\cpp">
+      <UniqueIdentifier>{1fc455d9-3e30-406a-9346-b691a10c912a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object\h">
+      <UniqueIdentifier>{73ec0651-9a45-43af-b96f-a5e4af2be307}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{57cf1e49-2e6b-4a46-b3b9-47951558cfed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\cpp">
+      <UniqueIdentifier>{c2a57a5d-bfed-4ea8-99dd-51573a5aa086}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\h">
+      <UniqueIdentifier>{3d3cb075-ad04-4f96-a5fe-41c126672629}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="start">
+      <UniqueIdentifier>{baa7f50d-c47a-4371-be37-df55d81e81fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="start\cpp">
+      <UniqueIdentifier>{2875c6b4-9f99-4a07-87a5-673b1305325a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="start\h">
+      <UniqueIdentifier>{ae2b38cd-afe6-4251-acb4-0b82ae96410c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="diagnosis">
+      <UniqueIdentifier>{5ed6f820-27e6-4636-a750-a922a9a85ee2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="diagnosis\cpp">
+      <UniqueIdentifier>{418a0b79-25b5-4eed-8033-69aed28a1555}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="diagnosis\h">
+      <UniqueIdentifier>{1f2d99e1-e807-43bb-afed-716532e51fc0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="game.cpp">
+      <Filter>game\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="title.cpp">
+      <Filter>title\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="titleui.cpp">
+      <Filter>title\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="debugproc.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="fade.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="input.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="result.cpp">
+      <Filter>result\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="tutorial.cpp">
+      <Filter>tutorial\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="camera.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="light.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="player.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="shadow.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="meshfield.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="fog.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="magic.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="loadscript.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="object.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="motion.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="effect.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="animal.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="particle.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="magicui.cpp">
+      <Filter>UI\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="spellui.cpp">
+      <Filter>UI\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="clock.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="battery.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="skybox.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="uimanager.cpp">
+      <Filter>UI\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="magiccircle.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="vibration.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="event.cpp">
+      <Filter>game\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="custommesh.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="magicbubble.cpp">
+      <Filter>UI\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="collision.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="brickwall.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="sound.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="grain.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="sparkle.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="goal.cpp">
+      <Filter>game\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="diagnosis.cpp">
+      <Filter>diagnosis\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="diagnosisui.cpp">
+      <Filter>diagnosis\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="resultui.cpp">
+      <Filter>result\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="start.cpp">
+      <Filter>start\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="startui.cpp">
+      <Filter>start\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="field.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="2deffect.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="2dparticle.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="key.cpp">
+      <Filter>game\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="tutorialui.cpp">
+      <Filter>tutorial\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="riverwall.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="aura.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="questionmark.cpp">
+      <Filter>UI\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="flash.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="eventobject.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="questui.cpp">
+      <Filter>UI\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="magiceffect.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="readyui.cpp">
+      <Filter>UI\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="destinationui.cpp">
+      <Filter>UI\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="gimmck.cpp">
+      <Filter>UI\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="effectfire.cpp">
+      <Filter>object\cpp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="game.h">
+      <Filter>game\h</Filter>
+    </ClInclude>
+    <ClInclude Include="title.h">
+      <Filter>title\h</Filter>
+    </ClInclude>
+    <ClInclude Include="titleui.h">
+      <Filter>title\h</Filter>
+    </ClInclude>
+    <ClInclude Include="debugproc.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="fade.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="input.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="main.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="result.h">
+      <Filter>result\h</Filter>
+    </ClInclude>
+    <ClInclude Include="tutorial.h">
+      <Filter>tutorial\h</Filter>
+    </ClInclude>
+    <ClInclude Include="camera.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="light.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="player.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="shadow.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="meshfield.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="fog.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="magic.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="loadscript.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="object.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="motion.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="effect.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="animal.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="particle.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="magicui.h">
+      <Filter>UI\h</Filter>
+    </ClInclude>
+    <ClInclude Include="spellui.h">
+      <Filter>UI\h</Filter>
+    </ClInclude>
+    <ClInclude Include="clock.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="battery.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="skybox.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="uimanager.h">
+      <Filter>UI\h</Filter>
+    </ClInclude>
+    <ClInclude Include="magiccircle.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="color.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="vibration.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="event.h">
+      <Filter>game\h</Filter>
+    </ClInclude>
+    <ClInclude Include="custommesh.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="magicbubble.h">
+      <Filter>UI\h</Filter>
+    </ClInclude>
+    <ClInclude Include="collision.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="brickwall.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="sound.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="grain.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="sparkle.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="goal.h">
+      <Filter>game\h</Filter>
+    </ClInclude>
+    <ClInclude Include="diagnosisui.h">
+      <Filter>diagnosis\h</Filter>
+    </ClInclude>
+    <ClInclude Include="diagnosis.h">
+      <Filter>diagnosis\h</Filter>
+    </ClInclude>
+    <ClInclude Include="resultui.h">
+      <Filter>result\h</Filter>
+    </ClInclude>
+    <ClInclude Include="start.h">
+      <Filter>start\h</Filter>
+    </ClInclude>
+    <ClInclude Include="startui.h">
+      <Filter>start\h</Filter>
+    </ClInclude>
+    <ClInclude Include="field.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="2deffect.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="2dparticle.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="key.h">
+      <Filter>game\h</Filter>
+    </ClInclude>
+    <ClInclude Include="tutorialui.h">
+      <Filter>tutorial\h</Filter>
+    </ClInclude>
+    <ClInclude Include="riverwall.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="aura.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="questionmark.h">
+      <Filter>UI\h</Filter>
+    </ClInclude>
+    <ClInclude Include="flash.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="eventobject.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="questui.h">
+      <Filter>UI\h</Filter>
+    </ClInclude>
+    <ClInclude Include="magiceffect.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+    <ClInclude Include="readyui.h">
+      <Filter>UI\h</Filter>
+    </ClInclude>
+    <ClInclude Include="destinationui.h">
+      <Filter>UI\h</Filter>
+    </ClInclude>
+    <ClInclude Include="gimmck.h">
+      <Filter>UI\h</Filter>
+    </ClInclude>
+    <ClInclude Include="effectfire.h">
+      <Filter>object\h</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
